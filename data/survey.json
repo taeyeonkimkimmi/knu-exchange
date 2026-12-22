@@ -437,6 +437,49 @@
   "consent_scope": "full"
  },
  {
+  "id": "feb31911",
+  "school": "katowice",
+  "university": "카토비체 경제대학교",
+  "university_en": "University of Economics in Katowice",
+  "country": "폴란드",
+  "city": "카토비체",
+  "term": "2023-1",
+  "dept_group": "사회계열",
+  "host_dept": "Department of Business & Economics",
+  "course": {
+   "language": "영어 수업",
+   "freedom": null,
+   "difficulty": null,
+   "recommend": "기업들의 경쟁 전략을 사례로 다루는 수업은 기업 전략에 관심 있으면 추천. 일부 수업은 40분 안팎의 발표가 필수라 부담이 될 수 있음."
+  },
+  "school_life": {
+   "programs": [],
+   "satisfaction": null,
+   "comment": "영어 수업 중심이고 팀 과제와 발표가 많은 편. 수강정정 기간이 2주로 넉넉하며, 한국인·아시아 학생이 적어 외국인 친구들과 어울릴 기회가 많음."
+  },
+  "housing": {
+   "method": null,
+   "location": "Basecamp in Katowice (사설기숙사)",
+   "access": null,
+   "safety": null,
+   "satisfaction": null,
+   "review": "교내 기숙사가 없어 사설 기숙사를 구하는 구조. 1인 1실에 개인 화장실이 있고 주방·세탁실·게임룸·스터디룸은 공용. 월 약 44만원(막판 계약이라 저렴했고 정가는 58만원 안팎). 건물 안 편의점과 근처 마트로 생활이 편하고 시설 상태는 좋은 편."
+  },
+  "money": {
+   "rent": "50만원 이하",
+   "living": "50만원~80만원",
+   "tip": "초기에 식당·간식으로 식비가 많이 나감. 직접 요리하면 월 30만원 이내도 가능하고, 빵·도넛은 매우 저렴. 공항에서 학교까지 택시가 비쌀 때가 있어 평소 요금을 미리 확인.",
+   "travel_countries": null,
+   "travel_style": [],
+   "travel_cost": null,
+   "total": null
+  },
+  "message": "조용하고 아기자기한 도시이고 공항이 있어 체코·헝가리·독일 여행이 쉽고 저렴함. 생활비를 아끼고 여행을 많이 다니길 권함. 영어 회화를 더 준비해 오지 못한 것이 가장 아쉽다고 함.",
+  "program": "교환",
+  "source": "report",
+  "consent_scope": "summary_only"
+ },
+ {
   "id": "84493c6b",
   "school": "leon",
   "university": "레온 대학교",
@@ -719,10 +762,53 @@
    "travel_cost": "200만원~350만원",
    "total": "1,500만원~2,000만원"
   },
-  "message": "4학년 2학기에 교환학생 갔고 그뒤로도 1년 학교 더 다녔습니다. 졸업 1년 늦어지는 것보다 6개월 파리에서 살아본 경험이 인생에 더 소중한 경험입니다. 교환학생을 위해 긴 기간 준비해본 경험과 이를 통한 성장은 생각보다 큽니다. 장학재단에서 생활비 대출을 해도 되고 군적금, 알바 등 돈 모을 방법은 많습니다. 돈 걱정보단 기대에 설레하는 마음을 가졌으면 좋겠습니다. 김태연 화이팅",
+  "message": "4학년 2학기에 교환학생 갔고 그뒤로도 1년 학교 더 다녔습니다. 졸업 1년 늦어지는 것보다 6개월 파리에서 살아본 경험이 인생에 더 소중한 경험입니다. 교환학생을 위해 긴 기간 준비해본 경험과 이를 통한 성장은 생각보다 큽니다. 장학재단에서 생활비 대출을 해도 되고 군적금, 알바 등 돈 모을 방법은 많습니다. 돈 걱정보단 기대에 설레하는 마음을 가졌으면 좋겠습니다.",
   "program": "교환",
   "source": "survey",
   "consent_scope": "full"
+ },
+ {
+  "id": "4540b090",
+  "school": "pecs",
+  "university": "페치 대학교",
+  "university_en": "University of Pécs",
+  "country": "헝가리",
+  "city": "페치",
+  "term": "2023-1",
+  "dept_group": "사회계열",
+  "host_dept": "Faculty of Business & Economics",
+  "course": {
+   "language": "영어 수업",
+   "freedom": null,
+   "difficulty": null,
+   "recommend": null
+  },
+  "school_life": {
+   "programs": [],
+   "satisfaction": null,
+   "comment": "과목마다 팀 과제가 있고 개강 후 2주간 수강정정이 가능. 오리엔테이션은 온라인으로 진행되며 학생증 발급 절차가 번거로운 편."
+  },
+  "housing": {
+   "method": "파견교 기숙사 신청",
+   "location": "PTE Szántó Kollégium (산토 기숙사)",
+   "access": null,
+   "safety": null,
+   "satisfaction": null,
+   "review": "기숙사 2인 1실이며 방 두 개가 화장실·샤워실·주방을 4명이 함께 씀. 주방용품이 없어 직접 구입해야 하고 세탁기 상태가 나쁨. 0층은 바퀴벌레가 자주 나오고 청소는 간단한 수준이라 직접 해야 함."
+  },
+  "money": {
+   "rent": "50만원 이하",
+   "living": null,
+   "tip": "마트 장보기는 저렴하지만 외식은 한국과 비슷하거나 비쌈. 현지 주방·자취용품이 비싸 한국에서 챙겨 오면 이득. 학생 교통 월권이 저렴하나 학생증이 있어야 함.",
+   "travel_countries": null,
+   "travel_style": [],
+   "travel_cost": null,
+   "total": null
+  },
+  "message": "영어가 부족하면 수업 이해와 친구 사귀기에서 답답함을 크게 느끼므로 영어 공부를 충분히 하고 오길 강하게 권함. 아시안마트에서 한식 재료를 구할 수 있음.",
+  "program": "교환",
+  "source": "report",
+  "consent_scope": "summary_only"
  },
  {
   "id": "00c82271",
